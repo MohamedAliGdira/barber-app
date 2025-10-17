@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1094663490376",
+    "project_id": "play-console-65121",
+    "storage_bucket": "play-console-65121.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1094663490376:android:b6868c9128fcd62564417d",
+        "android_client_info": {
+          "package_name": "com.barber.barber"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJO8wGMC4t8b6RYEFAtNXCSAclBbI6XXM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
